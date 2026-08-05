@@ -1,0 +1,13 @@
+{
+  "name": "hubox-website",
+  "version": "1.0.0",
+  "description": "Unified Hubox Design Website",
+  "main": "serve.js",
+  "scripts": {
+    "start": "node serve.js",
+    "dev": "node serve.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
