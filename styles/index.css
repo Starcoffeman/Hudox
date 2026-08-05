@@ -41242,3 +41242,15 @@ body.locked {
 
 /* Semantic Alias for Section: contact-form-section */
 .contact-form-section { display: block; }
+
+/* Fix for card title text overlapping photos */
+.tn-elem__21315739411775579012264000005 .tn-atom,
+.tn-elem__21315739411775581869504000040 .tn-atom,
+.tn-elem__21315739411775582446047000016 .tn-atom,
+.tn-elem__21315739411775745964314000016 .tn-atom,
+.tn-elem__21315739411775745980136000033 .tn-atom {
+    max-width: 145px !important;
+    white-space: nowrap !important;
+    letter-spacing: -0.02em !important;
+    font-size: 18px !important;
+}
