@@ -1,0 +1,2876 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>
+      Потолочные акустические решения Hubox — баффлы и дизайн-система
+    </title>
+    <meta
+      name="description"
+      content="Потолочные акустические решения Hubox: вертикальные и горизонтальные баффлы, парящие стены, система Армстронг. Собственное производство от 3 дней, более 30 цветов, гибкая персонализация."
+    />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=5.0"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      sizes="any"
+      href="assets/misc-home/123.svg"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <!-- CSS главной страницы: база, шапка, мобильное меню -->
+    <link rel="stylesheet" href="css/home/base.css" />
+    <link rel="stylesheet" href="css/home/01-header.css" />
+    <link rel="stylesheet" href="css/home/02-mobile-menu.css" />
+    <!-- Общие стили других страниц -->
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/ceiling.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/sections.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/fetr.css" />
+    <link rel="stylesheet" href="css/designers.css" />
+    <link rel="stylesheet" href="css/seiling.css" />
+
+    <!-- без defer: масштаб макета должен примениться до первой отрисовки -->
+    <script src="js/home/main.js"></script>
+      <style>
+      /* ===== MAIN WRAPPER ===== */
+      .ceil-wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: var(--gap, 10px);
+        padding-top: 6px !important;
+        padding-bottom: var(--gap, 10px);
+        width: 100%;
+        box-sizing: border-box;
+      }
+
+      /* ===== HERO 2 BLOCKS GRID ===== */
+      .hero-two-blocks-wrapper {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        align-items: stretch !important;
+        gap: 6px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+      }
+
+      /* Both cards strictly locked to equal height, NO rounded corners */
+      .hero-two-blocks-wrapper .hero-block-card,
+      .hero-two-blocks-wrapper .living-slider-wrapper,
+      .hero-two-blocks-wrapper .card-showroom-blue {
+        height: clamp(360px, 34vw, 600px) !important;
+        min-height: clamp(360px, 34vw, 600px) !important;
+        max-height: clamp(360px, 34vw, 600px) !important;
+        border-radius: 0 !important;
+        overflow: hidden !important;
+        box-sizing: border-box !important;
+      }
+
+      /* Left Card (Slider) */
+      .hero-two-blocks-wrapper .living-slider-wrapper {
+        position: relative !important;
+        background: #1a1a1a !important;
+        border-radius: 0 !important;
+      }
+
+      .living-slider-wrapper .living-slider-container,
+      .living-slider-wrapper .slider-container {
+        position: absolute !important;
+        inset: 0 !important;
+        z-index: 1 !important;
+      }
+
+      .living-slider-wrapper .slide {
+        position: absolute !important;
+        inset: 0 !important;
+        background-size: cover !important;
+        background-position: center !important;
+        background-repeat: no-repeat !important;
+        opacity: 0;
+        transition: opacity 0.4s ease;
+      }
+
+      .living-slider-wrapper .slide.active {
+        opacity: 1;
+      }
+
+      /* "Сделано в России" badge bottom-left - smaller size */
+      .living-slider-wrapper .made-in-russia {
+        position: absolute !important;
+        left: clamp(12px, 1.5vw, 22px) !important;
+        bottom: clamp(12px, 1.5vw, 22px) !important;
+        z-index: 20 !important;
+        display: flex !important;
+        align-items: center !important;
+        pointer-events: none !important;
+      }
+
+      .living-slider-wrapper .img-made-in {
+        width: clamp(60px, 5vw, 95px) !important;
+        height: auto !important;
+        display: block !important;
+      }
+
+      /* Progress bar top edge */
+      .living-slider-wrapper .slider-progress-container,
+      .living-slider-wrapper .slider-progress-mini {
+        position: absolute !important;
+        top: clamp(10px, 1.2vw, 18px) !important;
+        bottom: auto !important;
+        left: clamp(12px, 1.5vw, 22px) !important;
+        right: clamp(12px, 1.5vw, 22px) !important;
+        display: flex !important;
+        gap: 8px !important;
+        z-index: 20 !important;
+      }
+
+      .living-slider-wrapper .progress-segment {
+        flex: 1 !important;
+        height: 2px !important;
+        background: rgba(255, 255, 255, 0.35) !important;
+        border-radius: 2px !important;
+        overflow: hidden !important;
+        cursor: pointer !important;
+      }
+
+      .living-slider-wrapper .progress-fill {
+        height: 100% !important;
+        width: 0% !important;
+        background: #ffffff !important;
+      }
+
+      /* Right Card (Blue Card) - significantly smaller top & left paddings, no rounding */
+      .hero-two-blocks-wrapper .card-showroom-blue {
+        background-color: #cae0f1 !important;
+        border-radius: 0 !important;
+        padding: clamp(16px, 2vw, 28px) clamp(24px, 3.2vw, 48px) clamp(20px, 2.5vw, 36px) clamp(16px, 2vw, 28px) !important;
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: space-between !important;
+      }
+
+      .card-showroom-blue .showroom-card-top {
+        display: flex;
+        flex-direction: column;
+      }
+
+      /* Slightly smaller title font size */
+      .card-showroom-blue .showroom-card-title {
+        font-family: var(--t-headline-font, "TTFirsNeue", sans-serif) !important;
+        font-size: clamp(26px, 3.8vw, 58px) !important;
+        line-height: 0.92 !important;
+        font-weight: 500 !important;
+        color: #4c5262 !important;
+        letter-spacing: -0.02em !important;
+        margin: 0 0 clamp(8px, 1vw, 14px) 0 !important;
+        text-transform: lowercase !important;
+      }
+
+      .card-showroom-blue .showroom-card-sub {
+        font-family: var(--t-text-font, "TTNorms", sans-serif) !important;
+        font-size: clamp(11px, 0.85vw, 15px) !important;
+        color: #4c5262 !important;
+        text-transform: lowercase !important;
+        opacity: 0.8 !important;
+        margin: 0 !important;
+        letter-spacing: -0.01em !important;
+      }
+
+      .card-showroom-blue .showroom-card-bottom {
+        margin-top: auto !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+      }
+
+      .card-showroom-blue .showroom-card-text {
+        font-family: var(--t-text-font, "TTNorms", sans-serif) !important;
+        font-size: clamp(11px, 0.8vw, 14.5px) !important;
+        line-height: 1.55 !important;
+        color: #4c5262 !important;
+        text-transform: lowercase !important;
+        max-width: 440px !important;
+        opacity: 0.85 !important;
+        margin: 0 0 clamp(16px, 1.8vw, 26px) 0 !important;
+        letter-spacing: -0.01em !important;
+      }
+
+      .card-showroom-blue .btn-calculate-dark {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        height: clamp(38px, 2.8vw, 48px) !important;
+        padding: 0 clamp(22px, 2vw, 36px) !important;
+        background: #4c5262 !important;
+        color: #ffffff !important;
+        border-radius: 52px !important;
+        font-family: var(--t-text-font, "TTNorms", sans-serif) !important;
+        font-size: clamp(11px, 0.8vw, 14.5px) !important;
+        font-weight: 500 !important;
+        text-decoration: none !important;
+        transition: background 0.2s ease, transform 0.2s ease !important;
+        cursor: pointer !important;
+        white-space: nowrap !important;
+      }
+
+      .card-showroom-blue .btn-calculate-dark:hover {
+        background: var(--orange, #fa4616) !important;
+        transform: translateY(-2px) !important;
+      }
+
+      /* ===== СБРОС ЗУМА для fab и logoIcon ===== */
+      .fab-container,
+      .logoIconCloud__naeNM {
+        zoom: reset;
+      }
+
+      @media (max-width: 768px) {
+        .hero-two-blocks-wrapper {
+          grid-template-columns: 1fr;
+        }
+        .hero-two-blocks-wrapper .living-slider-wrapper,
+        .hero-two-blocks-wrapper .card-showroom-blue {
+          height: auto;
+          min-height: 360px;
+        }
+      }
+          /* ===== СОБСТВЕННОЕ ПРОИЗВОДСТВО ===== */
+      .ceil-production {
+        display: flex !important;
+        align-items: stretch !important;
+        justify-content: space-between !important;
+        background: #ffffff !important;
+        border-radius: 0 !important;
+        padding: clamp(18px, 2.2vw, 32px) clamp(20px, 2.5vw, 36px) !important;
+        min-height: clamp(500px, 30vw, 700px) !important;
+        box-sizing: border-box !important;
+        overflow: hidden !important;
+        width: 100% !important;
+        position: relative !important;
+      }
+
+      .ceil-production-text {
+        flex: 0 0 58% !important;
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: space-between !important;
+        max-width: 460px !important;
+        z-index: 2 !important;
+        position: relative !important;
+      }
+
+      .ceil-production-text h2,
+      .ceil-production-title {
+        font-family: var(--t-headline-font, "TTFirsNeue", sans-serif) !important;
+        color: #4c5262 !important;
+        font-size: clamp(18px, 2vw, 32px) !important;
+        font-weight: 500 !important;
+        line-height: 1.1 !important;
+        letter-spacing: -0.02em !important;
+        margin: 0 0 clamp(20px, 0.4vw, 40px) 0 !important;
+        text-transform: lowercase !important;
+      }
+
+      .ceil-production-desc {
+        font-family: var(--t-text-font, "TTNorms", sans-serif) !important;
+        font-size: clamp(10px, 0.7vw, 12.5px) !important;
+        line-height: 1.5 !important;
+        color: #6b7280 !important;
+        max-width: 380px !important;
+        margin: 0 !important;
+        text-transform: lowercase !important;
+      }
+
+      .ceil-production-text .ceil-production-formula,
+      .ceil-production-formula {
+        margin-top: auto !important;
+        padding-top: clamp(12px, 1.5vw, 24px) !important;
+        font-family: var(--t-headline-font, "TTFirsNeue", sans-serif) !important;
+        color: #fa4616 !important;
+        font-size: clamp(13px, 1.3vw, 22px) !important;
+        font-weight: 500 !important;
+        letter-spacing: -0.01em !important;
+        text-transform: lowercase !important;
+      }
+
+      /* Photo stretches 100% full height of right side */
+      .ceil-production-photo {
+        position: absolute !important;
+        top: 0 !important;
+        right: 0 !important;
+        bottom: 0 !important;
+        height: 100% !important;
+        min-height: 100% !important;
+        max-height: 100% !important;
+        width: 48% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+        overflow: hidden !important;
+        z-index: 1 !important;
+      }
+
+      .ceil-production-photo img {
+        width: 100% !important;
+        height: 100% !important;
+        min-height: 100% !important;
+        max-height: 100% !important;
+        object-fit: cover !important;
+        object-position: center center !important;
+        display: block !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+
+      @media (max-width: 768px) {
+        .ceil-production {
+          flex-direction: column !important;
+          padding: 16px 14px !important;
+          min-height: auto !important;
+        }
+        .ceil-production-text {
+          flex: 1 1 auto !important;
+          max-width: 100% !important;
+        }
+        .ceil-production-photo {
+          position: relative !important;
+          width: 100% !important;
+          height: 220px !important;
+          margin-top: 16px !important;
+        }
+      }
+          /* ===== ПРОДУКТОВЫЙ БОЛЬШОЙ БАННЕР (ВЕРТИКАЛЬНЫЕ БАФФЛЫ) ===== */
+      .ceil-product {
+        background: #ffffff !important;
+        border-radius: 0 !important;
+        overflow: hidden !important;
+        width: 100% !important;
+      }
+
+      .ceil-product-hero {
+        position: relative !important;
+        width: 100% !important;
+        height: clamp(420px, 38vw, 680px) !important;
+        min-height: 400px !important;
+        overflow: hidden !important;
+        border-radius: 0 !important;
+      }
+
+      .ceil-product-hero img {
+        position: absolute !important;
+        inset: 0 !important;
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        object-position: center !important;
+        z-index: 1 !important;
+      }
+
+      .ceil-product-hero::after {
+        content: "" !important;
+        position: absolute !important;
+        inset: 0 !important;
+        background: linear-gradient(
+          180deg,
+          rgba(0, 0, 0, 0.45) 0%,
+          rgba(0, 0, 0, 0.15) 50%,
+          rgba(0, 0, 0, 0.35) 100%
+        ) !important;
+        z-index: 2 !important;
+      }
+
+      .ceil-product-hero-overlay {
+        position: absolute !important;
+        inset: 0 !important;
+        z-index: 3 !important;
+        padding: clamp(14px, 1.8vw, 24px) clamp(16px, 2.2vw, 28px) !important;
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: space-between !important;
+        box-sizing: border-box !important;
+      }
+
+      .ceil-product-hero-top {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .ceil-product-hero-title {
+        font-family: var(--t-headline-font, "TTFirsNeue", sans-serif) !important;
+        font-size: clamp(36px, 5.2vw, 84px) !important;
+        font-weight: 500 !important;
+        color: #ffffff !important;
+        line-height: 0.9 !important;
+        letter-spacing: -0.02em !important;
+        margin: 0 0 clamp(12px, 1.4vw, 22px) 0 !important;
+        text-transform: lowercase !important;
+      }
+
+      .ceil-product-hero-desc {
+        font-family: var(--t-text-font, "TTNorms", sans-serif) !important;
+        font-size: clamp(11px, 0.85vw, 15px) !important;
+        line-height: 1.55 !important;
+        color: #ffffff !important;
+        opacity: 0.88 !important;
+        max-width: 440px !important;
+        margin: 0 0 clamp(20px, 2.2vw, 32px) 0 !important;
+        text-transform: lowercase !important;
+      }
+
+      .ceil-tags {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        gap: clamp(10px, 1vw, 16px) !important;
+        margin: 0 !important;
+      }
+
+      .ceil-tag {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        height: clamp(34px, 2.6vw, 44px) !important;
+        padding: 0 clamp(22px, 2.2vw, 36px) !important;
+        border: 1px solid rgba(255, 255, 255, 0.65) !important;
+        border-radius: 52px !important;
+        font-family: var(--t-text-font, "TTNorms", sans-serif) !important;
+        font-size: clamp(12px, 0.88vw, 15px) !important;
+        color: #ffffff !important;
+        background: transparent !important;
+      }
+
+      /* Bottom Centered Toggle Switch */
+      .ceil-toggle-centered {
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        width: 100% !important;
+        margin-top: auto !important;
+      }
+
+      .ceil-toggle-bar {
+        display: inline-flex !important;
+        align-items: center !important;
+        padding: 4px !important;
+        background: rgba(235, 237, 240, 0.85) !important;
+        backdrop-filter: blur(10px) !important;
+        border-radius: 52px !important;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15) !important;
+      }
+
+      .ceil-toggle-item {
+        display: inline-flex !important;
+        align-items: center !important;
+        gap: 8px !important;
+        height: clamp(36px, 2.8vw, 46px) !important;
+        padding: 0 clamp(16px, 1.8vw, 26px) !important;
+        border-radius: 52px !important;
+        font-family: var(--t-text-font, "TTNorms", sans-serif) !important;
+        font-size: clamp(11px, 0.8vw, 14.5px) !important;
+        font-weight: 500 !important;
+        border: none !important;
+        background: transparent !important;
+        color: #4c5262 !important;
+        cursor: pointer !important;
+        transition: all 0.25s ease !important;
+        line-height: 1.2 !important;
+        white-space: nowrap !important;
+      }
+
+      .ceil-toggle-item.is-active {
+        background: #4c5262 !important;
+        color: #ffffff !important;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2) !important;
+      }
+
+      .ceil-toggle-item svg {
+        flex-shrink: 0 !important;
+      }
+          /* ===== 2-COLUMN DETAILS WRAPPER (GALLERY SLIDER + SPECS) ===== */
+      .ceil-product-details-wrapper {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        gap: 6px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+      }
+
+      /* Left Side: Manual Slider Gallery */
+      .ceil-details-gallery {
+        position: relative !important;
+        width: 100% !important;
+        height: clamp(420px, 38vw, 680px) !important;
+        min-height: 400px !important;
+        background: #2a2a2a !important;
+        border-radius: 0 !important;
+        overflow: hidden !important;
+        box-sizing: border-box !important;
+      }
+
+      .ceil-gallery-slides {
+        position: absolute !important;
+        inset: 0 !important;
+      }
+
+      .ceil-gallery-slide {
+        position: absolute !important;
+        inset: 0 !important;
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        object-position: center !important;
+        opacity: 0 !important;
+        transition: opacity 0.35s ease !important;
+      }
+
+      .ceil-gallery-slide.active {
+        opacity: 1 !important;
+      }
+
+      /* Badge top-left: Star + text */
+      .ceil-gallery-badge-topleft {
+        position: absolute !important;
+        top: clamp(14px, 1.8vw, 26px) !important;
+        left: clamp(14px, 1.8vw, 26px) !important;
+        z-index: 20 !important;
+        display: flex !important;
+        align-items: center !important;
+        gap: 8px !important;
+        max-width: 320px !important;
+      }
+
+      .ceil-gallery-badge-topleft .ceil-star-icon {
+        flex-shrink: 0 !important;
+        width: clamp(24px, 2vw, 32px) !important;
+        height: clamp(24px, 2vw, 32px) !important;
+      }
+
+      .ceil-gallery-badge-topleft span {
+        font-family: var(--t-text-font, "TTNorms", sans-serif) !important;
+        font-size: clamp(10px, 0.72vw, 13px) !important;
+        line-height: 1.35 !important;
+        color: rgba(255, 255, 255, 0.9) !important;
+        text-transform: lowercase !important;
+      }
+
+      /* Light toggle button top-right */
+      .ceil-gallery-light-btn {
+        position: absolute !important;
+        top: clamp(14px, 1.8vw, 26px) !important;
+        right: clamp(14px, 1.8vw, 26px) !important;
+        z-index: 20 !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        gap: 8px !important;
+        height: clamp(32px, 2.4vw, 42px) !important;
+        padding: 0 clamp(14px, 1.4vw, 22px) !important;
+        background: rgba(240, 242, 245, 0.88) !important;
+        backdrop-filter: blur(8px) !important;
+        border-radius: 52px !important;
+        border: none !important;
+        color: #4c5262 !important;
+        font-family: var(--t-text-font, "TTNorms", sans-serif) !important;
+        font-size: clamp(11px, 0.78vw, 14px) !important;
+        font-weight: 500 !important;
+        cursor: pointer !important;
+        transition: all 0.2s ease !important;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.15) !important;
+      }
+
+      .ceil-gallery-light-btn.is-active {
+        background: linear-gradient(135deg, #F6EBDC 0%, #DAC8B4 100%) !important;
+        color: #4c5262 !important;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.12) !important;
+      }
+
+      /* Manual Slider Arrows positioned at bottom level of caption */
+      .ceil-gallery-arrow {
+        position: absolute !important;
+        top: auto !important;
+        bottom: clamp(16px, 2vw, 30px) !important;
+        transform: none !important;
+        z-index: 20 !important;
+        background: transparent !important;
+        border: none !important;
+        color: rgba(255, 255, 255, 0.85) !important;
+        cursor: pointer !important;
+        padding: 4px 12px !important;
+        transition: color 0.2s, transform 0.2s !important;
+        display: flex !important;
+        align-items: center !important;
+      }
+
+      .ceil-gallery-arrow:hover {
+        color: #ffffff !important;
+        transform: scale(1.15) !important;
+      }
+
+      .ceil-gallery-prev { left: clamp(16px, 2vw, 32px) !important; }
+      .ceil-gallery-next { right: clamp(16px, 2vw, 32px) !important; }
+
+      /* Bottom Caption */
+      .ceil-gallery-caption-bottom {
+        position: absolute !important;
+        bottom: clamp(16px, 2vw, 30px) !important;
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        z-index: 20 !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        text-align: center !important;
+        pointer-events: none !important;
+      }
+
+      .ceil-caption-title {
+        font-family: var(--t-headline-font, "TTFirsNeue", sans-serif) !important;
+        font-size: clamp(16px, 1.6vw, 26px) !important;
+        font-weight: 500 !important;
+        color: #ffffff !important;
+        text-transform: lowercase !important;
+      }
+
+      .ceil-caption-sub {
+        font-family: var(--t-text-font, "TTNorms", sans-serif) !important;
+        font-size: clamp(11px, 0.8vw, 14px) !important;
+        color: rgba(255, 255, 255, 0.8) !important;
+        text-transform: lowercase !important;
+        margin-top: 2px !important;
+      }
+
+      /* Right Side: Specs Table */
+      .ceil-details-specs {
+        background: #ffffff !important;
+        border-radius: 0 !important;
+        padding: clamp(20px, 2.8vw, 40px) clamp(24px, 3.8vw, 52px) !important;
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: space-between !important;
+        box-sizing: border-box !important;
+        height: clamp(420px, 38vw, 680px) !important;
+        min-height: 400px !important;
+      }
+
+      .ceil-specs-title {
+        font-family: var(--t-headline-font, "TTFirsNeue", sans-serif) !important;
+        font-size: clamp(22px, 2.3vw, 38px) !important;
+        font-weight: 500 !important;
+        color: #4c5262 !important;
+        margin: 0 0 clamp(12px, 1.5vw, 22px) 0 !important;
+        text-transform: lowercase !important;
+      }
+
+      .ceil-specs-table {
+        display: flex !important;
+        flex-direction: column !important;
+        flex: 1 !important;
+        justify-content: space-around !important;
+      }
+
+      .ceil-specs-row {
+        display: flex !important;
+        align-items: center !important;
+        padding: clamp(6px, 0.8vw, 13px) 0 !important;
+        border-bottom: 1px solid #e5e7eb !important;
+        position: relative !important;
+      }
+
+      .ceil-specs-row--last {
+        border-bottom: none !important;
+      }
+
+      .ceil-specs-label {
+        flex: 0 0 55% !important;
+        width: 55% !important;
+        font-family: var(--t-text-font, "TTNorms", sans-serif) !important;
+        font-size: clamp(11px, 0.85vw, 15px) !important;
+        color: #6b7280 !important;
+        text-transform: lowercase !important;
+        text-align: left !important;
+        padding-right: 12px !important;
+        box-sizing: border-box !important;
+      }
+
+      .ceil-specs-value {
+        flex: 0 0 45% !important;
+        width: 45% !important;
+        font-family: var(--t-headline-font, "TTFirsNeue", sans-serif) !important;
+        font-size: clamp(14px, 1.15vw, 19px) !important;
+        color: #fa4616 !important;
+        text-align: left !important;
+        text-transform: lowercase !important;
+        font-weight: 500 !important;
+      }
+
+      .ceil-specs-value,
+      .ceil-specs-value * {
+        color: #fa4616 !important;
+      }
+
+      .ceil-spot-badge {
+        position: absolute !important;
+        right: -10px !important;
+        bottom: -5px !important;
+        display: flex !important;
+        align-items: center !important;
+      }
+
+      .ceil-spot-badge img {
+        width: 38px !important;
+        height: 38px !important;
+        border-radius: 50% !important;
+        object-fit: cover !important;
+        border: 2px solid #ffffff !important;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.15) !important;
+      }
+
+      .ceil-plus-badge {
+        position: absolute !important;
+        right: -2px !important;
+        bottom: -2px !important;
+        width: 16px !important;
+        height: 16px !important;
+        background: #fa4616 !important;
+        color: #ffffff !important;
+        border-radius: 50% !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        font-size: 12px !important;
+        font-weight: bold !important;
+        line-height: 1 !important;
+      }
+
+      /* Orange Button with larger vertical padding & height */
+      .ceil-btn-orange {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: 100% !important;
+        height: clamp(50px, 4vw, 64px) !important;
+        padding: clamp(14px, 1.2vw, 18px) 0 !important;
+        background: #fa4616 !important;
+        color: #ffffff !important;
+        border-radius: 52px !important;
+        font-family: var(--t-headline-font, "TTFirsNeue", sans-serif) !important;
+        font-size: clamp(12px, 0.9vw, 16px) !important;
+        font-weight: 500 !important;
+        text-decoration: none !important;
+        transition: background 0.2s ease, transform 0.2s ease !important;
+        cursor: pointer !important;
+        text-transform: lowercase !important;
+        margin-top: clamp(12px, 1.5vw, 22px) !important;
+        box-sizing: border-box !important;
+      }
+
+      .ceil-btn-orange:hover {
+        background: #e03b0d !important;
+        transform: translateY(-2px) !important;
+      }
+
+      @media (max-width: 768px) {
+        .ceil-product-details-wrapper {
+          grid-template-columns: 1fr !important;
+        }
+        .ceil-details-gallery,
+        .ceil-details-specs {
+          height: auto !important;
+          min-height: 380px !important;
+        }
+      }
+          /* ===== ГИБКАЯ ПЕРСОНАЛИЗАЦИЯ ===== */
+      .ceil-personal {
+        background: #ffffff !important;
+        border-radius: 0 !important;
+        padding: clamp(18px, 2.2vw, 36px) clamp(20px, 2.5vw, 42px) !important;
+        box-sizing: border-box !important;
+        width: 100% !important;
+      }
+
+      .ceil-personal-head h2 {
+        font-family: var(--t-headline-font, "TTFirsNeue", sans-serif) !important;
+        color: #fa4616 !important;
+        font-size: clamp(32px, 4.2vw, 68px) !important;
+        font-weight: 500 !important;
+        line-height: 1.0 !important;
+        letter-spacing: -0.02em !important;
+        margin: 0 0 clamp(6px, 0.6vw, 10px) 0 !important;
+        text-transform: lowercase !important;
+      }
+
+      .ceil-personal-sub {
+        font-family: var(--t-headline-font, "TTFirsNeue", sans-serif) !important;
+        color: #4c5262 !important;
+        font-size: clamp(16px, 1.5vw, 24px) !important;
+        font-weight: 500 !important;
+        line-height: 1.15 !important;
+        letter-spacing: -0.01em !important;
+        text-transform: lowercase !important;
+        margin: 0 !important;
+      }
+
+      .ceil-personal-right {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: flex-end !important;
+        margin-top: clamp(14px, 1.8vw, 28px) !important;
+      }
+
+      .ceil-personal-text {
+        font-family: var(--t-text-font, "TTNorms", sans-serif) !important;
+        font-size: clamp(11px, 0.82vw, 14px) !important;
+        line-height: 1.5 !important;
+        color: #6b7280 !important;
+        max-width: 520px !important;
+        width: 100% !important;
+        margin: 0 0 clamp(12px, 1.2vw, 18px) 0 !important;
+        text-transform: lowercase !important;
+        text-align: left !important;
+      }
+
+      .ceil-personal-btn {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: 100% !important;
+        max-width: 520px !important;
+        height: clamp(46px, 3.5vw, 58px) !important;
+        background: #fa4616 !important;
+        color: #ffffff !important;
+        border-radius: 52px !important;
+        font-family: var(--t-headline-font, "TTFirsNeue", sans-serif) !important;
+        font-size: clamp(12px, 0.88vw, 15px) !important;
+        font-weight: 500 !important;
+        text-decoration: none !important;
+        text-transform: lowercase !important;
+        transition: background 0.2s ease, transform 0.2s ease !important;
+        box-sizing: border-box !important;
+      }
+
+      .ceil-personal-btn:hover {
+        background: #e03b0d !important;
+        transform: translateY(-2px) !important;
+      }
+
+      /* ===== СРАВНЕНИЕ ПЕРСОНАЛИЗАЦИИ (ОФИСЫ / HORECA) ===== */
+      .ceil-compare-section {
+        width: 100% !important;
+        margin-top: 6px !important;
+        box-sizing: border-box !important;
+      }
+
+      .ceil-compare-container {
+        position: relative !important;
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        gap: 0 !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+      }
+
+      .ceil-compare-card {
+        position: relative !important;
+        width: 100% !important;
+        height: clamp(380px, 35vw, 620px) !important;
+        background: #e5e7eb !important;
+        border-radius: 0 !important;
+        overflow: hidden !important;
+      }
+
+      .ceil-compare-card img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        object-position: center !important;
+        display: block !important;
+        transition: opacity 0.3s ease !important;
+      }
+
+      .ceil-compare-badge {
+        position: absolute !important;
+        top: clamp(14px, 1.8vw, 24px) !important;
+        left: clamp(14px, 1.8vw, 24px) !important;
+        z-index: 10 !important;
+        padding: clamp(8px, 1vw, 12px) clamp(16px, 1.6vw, 24px) !important;
+        background: rgba(240, 242, 245, 0.88) !important;
+        backdrop-filter: blur(8px) !important;
+        border-radius: 52px !important;
+        font-family: var(--t-text-font, "TTNorms", sans-serif) !important;
+        font-size: clamp(11px, 0.78vw, 14px) !important;
+        font-weight: 500 !important;
+        color: #4c5262 !important;
+        line-height: 1.35 !important;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.12) !important;
+        pointer-events: none !important;
+        text-transform: lowercase !important;
+      }
+
+      .ceil-compare-badge--wide {
+        max-width: 400px !important;
+      }
+
+      .ceil-compare-toggle-wrapper {
+        position: absolute !important;
+        bottom: clamp(16px, 2vw, 30px) !important;
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        z-index: 20 !important;
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+      }
+
+      .ceil-compare-toggle-bar {
+        display: inline-flex !important;
+        align-items: center !important;
+        padding: 4px !important;
+        background: rgba(235, 237, 240, 0.88) !important;
+        backdrop-filter: blur(10px) !important;
+        border-radius: 52px !important;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.15) !important;
+      }
+
+      .ceil-compare-toggle-btn {
+        display: inline-flex !important;
+        align-items: center !important;
+        gap: 8px !important;
+        height: clamp(34px, 2.6vw, 44px) !important;
+        padding: 0 clamp(16px, 1.8vw, 24px) !important;
+        border-radius: 52px !important;
+        font-family: var(--t-text-font, "TTNorms", sans-serif) !important;
+        font-size: clamp(11px, 0.8vw, 14.5px) !important;
+        font-weight: 500 !important;
+        border: none !important;
+        background: transparent !important;
+        color: #4c5262 !important;
+        cursor: pointer !important;
+        transition: all 0.25s ease !important;
+        white-space: nowrap !important;
+      }
+
+      .ceil-compare-toggle-btn.is-active {
+        background: #4c5262 !important;
+        color: #ffffff !important;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.2) !important;
+      }
+
+      /* ===== 5. ФУРНИТУРА ===== */
+      .ceil-hardware {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        gap: 6px !important;
+        width: 100% !important;
+        margin-top: 6px !important;
+        background: transparent !important;
+        padding: 0 !important;
+        box-sizing: border-box !important;
+      }
+
+      .ceil-hardware-card {
+        background: #ffffff !important;
+        border-radius: 0 !important;
+        padding: clamp(18px, 2.2vw, 36px) clamp(20px, 2.5vw, 42px) !important;
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: flex-start !important;
+        height: clamp(380px, 36vw, 620px) !important;
+        box-sizing: border-box !important;
+      }
+
+      .ceil-hardware-card h2 {
+        font-family: var(--t-headline-font, "TTFirsNeue", sans-serif) !important;
+        color: #4c5262 !important;
+        font-size: clamp(24px, 2.5vw, 42px) !important;
+        font-weight: 500 !important;
+        line-height: 1.15 !important;
+        margin: 0 0 clamp(20px, 2.2vw, 36px) 0 !important;
+        text-transform: lowercase !important;
+      }
+
+      .ceil-hardware-card p {
+        font-family: var(--t-text-font, "TTNorms", sans-serif) !important;
+        font-size: clamp(11px, 0.88vw, 15px) !important;
+        line-height: 1.55 !important;
+        color: #6b7280 !important;
+        margin: 0 !important;
+        text-transform: lowercase !important;
+      }
+
+      .ceil-hardware-photo {
+        background: #ffffff !important;
+        border-radius: 0 !important;
+        height: clamp(380px, 36vw, 620px) !important;
+        max-height: none !important;
+        overflow: hidden !important;
+        flex: none !important;
+      }
+
+      .ceil-hardware-photo img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        object-position: center !important;
+        display: block !important;
+      }
+
+      @media (max-width: 768px) {
+        .ceil-hardware {
+          grid-template-columns: 1fr !important;
+        }
+        .ceil-hardware-card,
+        .ceil-hardware-photo {
+          height: auto !important;
+          min-height: 320px !important;
+        }
+      }
+          /* ===== 6. ПОЖАРНАЯ БЕЗОПАСНОСТЬ / ЭКО-ФЕТР ===== */
+      .ceil-fire {
+        background: #ffffff !important;
+        border-radius: 0 !important;
+        padding: clamp(28px, 3.5vw, 56px) clamp(32px, 4vw, 64px) !important;
+        margin-top: 6px !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+      }
+
+      .ceil-fire-head {
+        display: flex !important;
+        justify-content: space-between !important;
+        align-items: flex-start !important;
+        gap: 24px !important;
+        width: 100% !important;
+      }
+
+      .ceil-fire-head h2 {
+        font-family: var(--t-headline-font, "TTFirsNeue", sans-serif) !important;
+        color: #4c5262 !important;
+        font-size: clamp(22px, 2.2vw, 36px) !important;
+        font-weight: 500 !important;
+        line-height: 1.15 !important;
+        margin: 0 !important;
+        text-transform: lowercase !important;
+      }
+
+      .ceil-fire-btns {
+        display: flex !important;
+        gap: 16px !important;
+        flex-wrap: wrap !important;
+        align-items: center !important;
+      }
+
+      .ceil-fire-btn {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        height: clamp(42px, 3.2vw, 52px) !important;
+        padding: 0 clamp(20px, 2vw, 32px) !important;
+        background: #fa4616 !important;
+        color: #ffffff !important;
+        border-radius: 52px !important;
+        font-family: var(--t-headline-font, "TTFirsNeue", sans-serif) !important;
+        font-size: clamp(11px, 0.82vw, 14px) !important;
+        font-weight: 500 !important;
+        text-decoration: none !important;
+        text-transform: lowercase !important;
+        transition: background 0.2s ease, transform 0.2s ease !important;
+        white-space: nowrap !important;
+      }
+
+      .ceil-fire-btn:hover {
+        background: #e03b0d !important;
+        transform: translateY(-2px) !important;
+      }
+
+      .ceil-fire-grid {
+        display: grid !important;
+        grid-template-columns: repeat(6, 1fr) !important;
+        gap: clamp(12px, 1.5vw, 24px) !important;
+        margin-top: clamp(36px, 4vw, 64px) !important;
+        width: 100% !important;
+      }
+
+      .ceil-fire-grid > div {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+      }
+
+      .ceil-fire-value {
+        font-family: var(--t-headline-font, "TTFirsNeue", sans-serif) !important;
+        font-size: clamp(42px, 4.8vw, 76px) !important;
+        font-weight: 400 !important;
+        color: #fa4616 !important;
+        line-height: 1.0 !important;
+        margin-bottom: 8px !important;
+        display: block !important;
+      }
+
+      .ceil-fire-label {
+        font-family: var(--t-text-font, "TTNorms", sans-serif) !important;
+        font-size: clamp(10px, 0.78vw, 13px) !important;
+        font-weight: 500 !important;
+        line-height: 1.25 !important;
+        color: #fa4616 !important;
+        text-transform: lowercase !important;
+        text-align: left !important;
+      }
+
+      @media (max-width: 900px) {
+        .ceil-fire-grid {
+          grid-template-columns: repeat(3, 1fr) !important;
+        }
+      }
+
+      @media (max-width: 600px) {
+        .ceil-fire-head {
+          flex-direction: column !important;
+        }
+        .ceil-fire-grid {
+          grid-template-columns: repeat(2, 1fr) !important;
+        }
+      }
+          /* ===== 7. КОНТАКТЫ / ФУТЕР БЛОК ===== */
+      .ceil-contact {
+        background: #4c5262 !important;
+        border-radius: 0 !important;
+        padding: clamp(20px, 3vw, 40px) clamp(20px, 3vw, 60px) !important;
+        margin-top: 6px !important;
+        color: #ffffff !important;
+        box-sizing: border-box !important;
+        width: 100% !important;
+      }
+
+      .ceil-contact-top {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        gap: clamp(32px, 4vw, 80px) !important;
+        align-items: center !important;
+        width: 100% !important;
+      }
+
+      .ceil-contact-left h2 {
+        font-family: var(--t-headline-font, "TTFirsNeue", sans-serif) !important;
+        color: #ffffff !important;
+        font-size: clamp(36px, 4.5vw, 72px) !important;
+        font-weight: 500 !important;
+        line-height: 1.05 !important;
+        margin: 0 0 clamp(24px, 2.8vw, 44px) 0 !important;
+        text-transform: lowercase !important;
+      }
+
+      .ceil-contact-list {
+        list-style: none !important;
+        padding: 0 !important;
+        margin: 0 0 clamp(32px, 3.8vw, 60px) 0 !important;
+      }
+
+      .ceil-contact-list li {
+        position: relative !important;
+        padding-left: 24px !important;
+        font-family: var(--t-headline-font, "TTFirsNeue", sans-serif) !important;
+        font-size: clamp(16px, 1.6vw, 25px) !important;
+        font-weight: 500 !important;
+        line-height: 1.2 !important;
+        color: #ffffff !important;
+        margin-bottom: clamp(16px, 2vw, 26px) !important;
+        text-transform: lowercase !important;
+      }
+
+      .ceil-contact-list li::before {
+        content: "•" !important;
+        position: absolute !important;
+        left: 0 !important;
+        top: 0 !important;
+        color: #ffffff !important;
+        font-size: 1.2em !important;
+        line-height: 1 !important;
+      }
+
+      .ceil-contact-orange-socials {
+        display: flex !important;
+        gap: 14px !important;
+        align-items: center !important;
+      }
+
+      .ceil-orange-circle {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: clamp(42px, 3.5vw, 50px) !important;
+        height: clamp(42px, 3.5vw, 50px) !important;
+        background: #fa4616 !important;
+        border-radius: 50% !important;
+        transition: transform 0.2s ease, background 0.2s ease !important;
+        text-decoration: none !important;
+      }
+
+      .ceil-orange-circle:hover {
+        background: #e03b0d !important;
+        transform: scale(1.08) !important;
+      }
+
+      .ceil-orange-circle i {
+        color: #ffffff !important;
+        font-size: clamp(18px, 1.6vw, 22px) !important;
+        line-height: 1 !important;
+      }
+
+      .ceil-contact-right {
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: center !important;
+        height: 100% !important;
+        padding-top: 0 !important;
+      }
+
+      .ceil-form-field-line {
+        margin-bottom: 24px !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.4) !important;
+      }
+
+      .ceil-form-field-line input {
+        width: 100% !important;
+        background: transparent !important;
+        border: none !important;
+        outline: none !important;
+        color: #ffffff !important;
+        font-family: var(--t-text-font, "TTNorms", sans-serif) !important;
+        font-size: clamp(14px, 1.1vw, 17px) !important;
+        padding: 12px 0 !important;
+        box-sizing: border-box !important;
+      }
+
+      .ceil-form-field-line input::placeholder {
+        color: rgba(255, 255, 255, 0.65) !important;
+      }
+
+      .ceil-form-check-clean {
+        display: flex !important;
+        align-items: flex-start !important;
+        gap: 10px !important;
+        margin-bottom: 28px !important;
+      }
+
+      .ceil-form-check-clean input[type="checkbox"] {
+        appearance: none !important;
+        width: 16px !important;
+        height: 16px !important;
+        border: 1px solid rgba(255, 255, 255, 0.6) !important;
+        border-radius: 2px !important;
+        background: transparent !important;
+        cursor: pointer !important;
+        flex-shrink: 0 !important;
+        margin-top: 2px !important;
+      }
+
+      .ceil-form-check-clean input[type="checkbox"]:checked {
+        background: #fa4616 !important;
+        border-color: #fa4616 !important;
+      }
+
+      .ceil-form-check-clean label {
+        font-family: var(--t-text-font, "TTNorms", sans-serif) !important;
+        font-size: clamp(9px, 0.72vw, 11px) !important;
+        line-height: 1.4 !important;
+        color: rgba(255, 255, 255, 0.7) !important;
+        cursor: pointer !important;
+        text-transform: lowercase !important;
+      }
+
+      .ceil-form-check-clean label a {
+        color: rgba(255, 255, 255, 0.85) !important;
+        text-decoration: underline !important;
+      }
+
+      .ceil-form-btn-muted {
+        width: 100% !important;
+        height: clamp(46px, 3.5vw, 56px) !important;
+        background: rgba(255, 255, 255, 0.22) !important;
+        color: rgba(255, 255, 255, 0.85) !important;
+        border: none !important;
+        border-radius: 52px !important;
+        font-family: var(--t-headline-font, "TTFirsNeue", sans-serif) !important;
+        font-size: clamp(12px, 0.9vw, 15px) !important;
+        font-weight: 500 !important;
+        cursor: pointer !important;
+        text-transform: lowercase !important;
+        transition: background 0.25s ease, color 0.25s ease !important;
+      }
+
+      .ceil-form-btn-muted:hover {
+        background: rgba(255, 255, 255, 0.35) !important;
+        color: #ffffff !important;
+      }
+
+      .ceil-contact-bottom {
+        display: grid !important;
+        grid-template-columns: repeat(3, 1fr) !important;
+        gap: 24px !important;
+        margin-top: clamp(48px, 6vw, 96px) !important;
+        align-items: flex-end !important;
+        width: 100% !important;
+      }
+
+      .ceil-contact-col {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 4px !important;
+      }
+
+      .ceil-social-mini-icons {
+        display: flex !important;
+        gap: 12px !important;
+        margin-bottom: 8px !important;
+      }
+
+      .ceil-social-mini-icons a {
+        color: #ffffff !important;
+        font-size: 14px !important;
+        text-decoration: none !important;
+        opacity: 0.85 !important;
+        transition: opacity 0.2s ease !important;
+      }
+
+      .ceil-social-mini-icons a:hover {
+        opacity: 1 !important;
+      }
+
+      .ceil-bottom-link {
+        font-family: var(--t-text-font, "TTNorms", sans-serif) !important;
+        font-size: clamp(11px, 0.82vw, 14px) !important;
+        color: rgba(255, 255, 255, 0.85) !important;
+        text-decoration: none !important;
+        line-height: 1.4 !important;
+      }
+
+      .ceil-bottom-link:hover {
+        color: #ffffff !important;
+        text-decoration: underline !important;
+      }
+
+      .ceil-bottom-text {
+        font-family: var(--t-text-font, "TTNorms", sans-serif) !important;
+        font-size: clamp(11px, 0.82vw, 14px) !important;
+        color: rgba(255, 255, 255, 0.85) !important;
+        line-height: 1.4 !important;
+        margin: 0 !important;
+      }
+
+      @media (max-width: 768px) {
+        .ceil-contact-top {
+          grid-template-columns: 1fr !important;
+        }
+        .ceil-contact-bottom {
+          grid-template-columns: 1fr !important;
+          gap: 20px !important;
+        }
+      }
+          /* ===== MAIN GLOBAL FOOTER ===== */
+      .main-footer {
+        background-color: #ededee !important;
+        border-radius: 0 !important;
+        padding: clamp(24px, 2.5vw, 48px) clamp(28px, 3.2vw, 64px) !important;
+        margin-top: 6px !important;
+        color: #838893 !important;
+        font-family: var(--t-text-font, "TTNorms", sans-serif) !important;
+        font-size: clamp(11px, 0.82vw, 14px) !important;
+        line-height: 1.5 !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+      }
+
+      .footer-container {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: clamp(14px, 1.6vw, 28px) !important;
+      }
+
+      .footer-grid-row {
+        display: flex !important;
+        justify-content: space-between !important;
+        align-items: flex-start !important;
+        width: 100% !important;
+      }
+
+      .footer-info-left p,
+      .footer-info-right p,
+      .footer-info-right a {
+        margin: 0 0 4px 0 !important;
+        display: block !important;
+        text-decoration: none !important;
+        color: #838893 !important;
+        font-size: clamp(11px, 0.82vw, 14px) !important;
+        line-height: 1.4 !important;
+      }
+
+      .footer-info-right {
+        text-align: left !important;
+      }
+
+      .footer-address,
+      .footer-copyright {
+        margin-top: 0 !important;
+        opacity: 0.9 !important;
+      }
+
+      .footer-bottom-links {
+        display: flex !important;
+        justify-content: space-between !important;
+        gap: clamp(12px, 1.5vw, 24px) !important;
+        border-top: none !important;
+        padding-top: clamp(8px, 1vw, 16px) !important;
+        flex-wrap: wrap !important;
+      }
+
+      .footer-bottom-links a {
+        color: #838893 !important;
+        text-decoration: none !important;
+        font-size: clamp(10.5px, 0.78vw, 13px) !important;
+        text-transform: lowercase !important;
+        opacity: 0.9 !important;
+        transition: color 0.2s ease !important;
+      }
+
+      .footer-bottom-links a:hover {
+        color: #fa4616 !important;
+      }
+          /* ===== MOBILE RESPONSIVE FIXES FOR CEILING.HTML ===== */
+      @media (max-width: 900px) {
+        .ceil-wrapper {
+          padding-top: 10px !important;
+        }
+        .hero-two-blocks-wrapper {
+          grid-template-columns: 1fr !important;
+          gap: 6px !important;
+        }
+        .hero-two-blocks-wrapper .hero-block-card,
+        .hero-two-blocks-wrapper .living-slider-wrapper,
+        .hero-two-blocks-wrapper .card-showroom-blue {
+          height: auto !important;
+          min-height: 280px !important;
+          max-height: none !important;
+        }
+        .ceil-product-details-wrapper {
+          grid-template-columns: 1fr !important;
+          gap: 6px !important;
+        }
+        .ceil-details-gallery {
+          height: clamp(260px, 50vw, 360px) !important;
+          min-height: auto !important;
+        }
+        .ceil-compare-container {
+          grid-template-columns: 1fr !important;
+          gap: 6px !important;
+        }
+        .ceil-compare-badge {
+          font-size: 11px !important;
+          padding: 6px 12px !important;
+        }
+        .ceil-compare-switch {
+          position: relative !important;
+          bottom: auto !important;
+          left: auto !important;
+          transform: none !important;
+          margin: 16px auto !important;
+          width: fit-content !important;
+        }
+        .ceil-hardware {
+          grid-template-columns: 1fr !important;
+          gap: 6px !important;
+        }
+        .ceil-fire-head {
+          flex-direction: column !important;
+          align-items: flex-start !important;
+          gap: 14px !important;
+        }
+        .ceil-fire-grid {
+          grid-template-columns: repeat(3, 1fr) !important;
+          gap: 12px !important;
+        }
+        .ceil-contact-top {
+          grid-template-columns: 1fr !important;
+          gap: 24px !important;
+        }
+        .ceil-contact {
+          padding: 28px 20px !important;
+        }
+      }
+
+      @media (max-width: 576px) {
+        .ceil-fire-grid {
+          grid-template-columns: repeat(2, 1fr) !important;
+          gap: 10px !important;
+        }
+        .ceil-fire-value {
+          font-size: clamp(32px, 8vw, 44px) !important;
+        }
+        .ceil-fire-label {
+          font-size: 11px !important;
+        }
+        .ceil-contact-left h2 {
+          font-size: clamp(28px, 7vw, 38px) !important;
+        }
+        .ceil-contact-list li {
+          font-size: 14px !important;
+        }
+        .footer-grid-row {
+          flex-direction: column !important;
+          gap: 8px !important;
+        }
+        .footer-bottom-links {
+          flex-direction: column !important;
+          gap: 8px !important;
+        }
+      }
+          /* ===== MOBILE TOP SPACING FIX ===== */
+      @media (max-width: 768px) {
+        body {
+          padding-top: 0 !important;
+        }
+        .ceil-wrapper {
+          padding-top: 5px !important;
+          margin-top: 0 !important;
+        }
+        .hero-two-blocks-wrapper {
+          margin-top: 0 !important;
+          padding-top: 0 !important;
+        }
+      }
+    </style>
+  </head>
+</head>
+  <body>
+    <!-- ===== ШАПКА ===== -->
+    <header class="header">
+      <div class="header-bar">
+        <a class="header-logo" href="index.html" aria-label="Hubox — на главную">
+          <img src="img/logo.svg" alt="Hubox acoustic decor" width="80" height="46" />
+        </a>
+
+        <span class="header-line header-line--left" aria-hidden="true"></span>
+        <span class="header-line header-line--right" aria-hidden="true"></span>
+        <span class="header-line header-line--mid" aria-hidden="true"></span>
+
+        <nav class="header-top" aria-label="Разделы сайта">
+          <a class="header-top-link" href="index.html">главная</a>
+          <a class="header-top-link" href="walls.html">стеновые панели</a>
+          <a class="header-top-link" href="designers.html">дизайнерам и строителям</a>
+          <a class="header-top-link" href="fetr.html">о фетре</a>
+          <a class="header-top-link header-top-link--last is-current" href="ceiling.html">потолочные решения</a>
+        </nav>
+
+        <a class="header-callback btn btn--outline" href="#contacts">обратный звонок</a>
+        <a class="header-phone" href="tel:+79819200133">+7(981) 920-01-33</a>
+
+        <button class="header-burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+          <svg viewBox="0 0 45 45" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path
+              fill="transparent"
+              stroke="#c9cbd0"
+              d="M22.5 1C34.3741 1 44 10.6259 44 22.5C44 34.3741 34.3741 44 22.5 44C10.6259 44 1 34.3741 1 22.5C1 10.6259 10.6259 1 22.5 1Z"
+            />
+            <line stroke="#4c5262" stroke-linecap="round" x1="13" y1="18.5" x2="32" y2="18.5" />
+            <line stroke="#4c5262" stroke-linecap="round" x1="13" y1="23.5" x2="32" y2="23.5" />
+            <line stroke="#4c5262" stroke-linecap="round" x1="13" y1="28.5" x2="32" y2="28.5" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- ===== МОБИЛЬНОЕ МЕНЮ ===== -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <div class="mobile-menu-inner">
+        <span class="mobile-menu-bg" aria-hidden="true"></span>
+        <span class="mobile-menu-head" aria-hidden="true"></span>
+
+        <a class="mobile-menu-logo" href="index.html" aria-label="Hubox — на главную">
+          <img src="img/logo-white.svg" alt="Hubox acoustic decor" width="62" height="36" />
+        </a>
+
+        <button class="mobile-menu-close" type="button" aria-label="Закрыть меню">
+          <svg viewBox="0 0 45 45" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path
+              fill="transparent"
+              stroke="#fff"
+              d="M22.5 1C34.374 1 44 10.626 44 22.5C44 34.374 34.374 44 22.5 44C10.626 44 1 34.374 1 22.5C1 10.626 10.626 1 22.5 1Z"
+            />
+            <line stroke="#fff" stroke-linecap="round" x1="15.87" y1="15.87" x2="29.13" y2="29.13" />
+            <line stroke="#fff" stroke-linecap="round" x1="15.87" y1="29.13" x2="29.13" y2="15.87" />
+          </svg>
+        </button>
+
+        <nav class="mobile-menu-nav" aria-label="Основное меню">
+          <a class="mobile-menu-link" href="index.html">главная</a>
+          <span class="mobile-menu-line" aria-hidden="true"></span>
+          <a class="mobile-menu-link" href="walls.html">стеновые панели</a>
+          <span class="mobile-menu-line" aria-hidden="true"></span>
+          <a class="mobile-menu-link" href="designers.html">дизайнерам и&nbsp;строителям</a>
+          <span class="mobile-menu-line" aria-hidden="true"></span>
+          <a class="mobile-menu-link" href="fetr.html">о фетре</a>
+          <span class="mobile-menu-line" aria-hidden="true"></span>
+          <a class="mobile-menu-link is-current" href="ceiling.html">потолочные решения</a>
+        </nav>
+
+        <a class="mobile-menu-banner" href="#contacts">
+          <img
+            src="assets/misc-home/Group_3585_menu.png.webp"
+            alt="Получите персональную консультацию быстро"
+            width="330"
+            height="109"
+            loading="lazy"
+          />
+        </a>
+      </div>
+    </div>
+
+    <!-- ===== ОСНОВНОЙ КОНТЕНТ ===== -->
+    <main class="ceil-wrapper">
+      <!-- ===== ВТОРОЙ БЛОК: СЛАЙДЕР (5 ФОТО) + ЦИФРОВОЙ ШОУРУМ ===== -->
+            <section class="hero-two-blocks-wrapper" id="hero">
+        <div class="hero-block-card living-slider-wrapper hero-slider reveal active">
+          <div class="living-slider-container slider-container">
+            <div
+              class="slide active"
+              style="background-image: url(&quot;assets/image/ceiling/Img-frame.png&quot;);"
+            ></div>
+            <div
+              class="slide"
+              style="background-image: url(&quot;assets/image/ceiling/7f8760cae9570dcd5615.jpg&quot;);"
+            ></div>
+          </div>
+          <div class="slider-progress-mini slider-progress-container">
+            <div class="progress-segment">
+              <div class="progress-fill"></div>
+            </div>
+            <div class="progress-segment">
+              <div class="progress-fill"></div>
+            </div>
+          </div>
+          <div class="made-in-russia">
+            <img
+              src="assets/svg/made-in-russia.svg"
+              alt="Сделано в России"
+              class="img-made-in"
+            />
+          </div>
+        </div>
+
+        <div
+          class="hero-block-card card-showroom-blue reveal active delay-1"
+          id="showroom"
+        >
+          <div class="showroom-card-top">
+            <h1 class="showroom-card-title">
+              потолочные<br />акустические<br />решения
+            </h1>
+            <p class="showroom-card-sub">
+              с бесконечными возможностями персонализации
+            </p>
+          </div>
+
+          <div class="showroom-card-bottom">
+            <p class="showroom-card-text">
+              преобразите любое пространство с помощью наших акустических баффлов,
+              созданных для уникальных пространств и комфорта. наши баффлы не только
+              акустически эффективны, но и идеально подходят для современных зданий
+              благодаря своей открытой конструкции
+            </p>
+            <a href="#" class="btn-calculate-dark">рассчитать проект</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. СОБСТВЕННОЕ ПРОИЗВОДСТВО ────────────────────────────────── -->
+            <section class="ceil-production reveal" id="production">
+        <div class="ceil-production-text">
+          <h2 class="ceil-production-title">
+            собственное производство<br />баффлов от 3х дней
+          </h2>
+          <p class="ceil-production-desc">
+            наше производство находится в россии. все продукты выполнены из
+            высококачественного эко-фетра. фетр это экологичный взгляд на
+            повторное использование и переработку пластиковых частиц.
+            искусственный эко-фетр hubox на 100% состоит из полиэфирного
+            волокна и обладает превосходными акустическими свойствами
+          </p>
+          <p class="ceil-production-formula">расчёт + производство + монтаж</p>
+        </div>
+        <div class="ceil-production-photo">
+          <img
+            src="assets/image/ceiling/4e73d350dce2d00bff9a0ee2f32a8b1e5c2230b6.png"
+            alt="Собственное производство баффлов Hubox"
+            loading="lazy"
+          />
+        </div>
+      </section>
+
+      <!-- ─── 3.1 ВЕРТИКАЛЬНЫЕ БАФФЛЫ: баннер ─── -->
+      <section class="ceil-product reveal" id="products">
+        <div class="ceil-product-hero">
+          <img
+            src="assets/image/ceiling/black.png"
+            alt="Вертикальные баффлы Hubox"
+            loading="lazy"
+          />
+          <div class="ceil-product-hero-overlay">
+            <div class="ceil-product-hero-top">
+              <h2 class="ceil-product-hero-title">вертикальные баффлы</h2>
+              <p class="ceil-product-hero-desc">
+                оцените наше высокоэффективное потолочное решение для любых
+                помещений. прямые баффлы создают исключительный акустический
+                комфорт в офисах, ресторанах и производственных пространствах
+              </p>
+              <div class="ceil-tags">
+                <span class="ceil-tag">HORECA</span>
+                <span class="ceil-tag">офисы</span>
+              </div>
+            </div>
+
+            <div class="ceil-toggle-centered">
+              <div class="ceil-toggle-bar">
+                <button
+                  class="ceil-toggle-item is-active"
+                  type="button"
+                  data-img="assets/image/ceiling/black.png"
+                >
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                  </svg>
+                  <span>шумоподавление<br />+ освещение</span>
+                </button>
+
+                <button
+                  class="ceil-toggle-item"
+                  type="button"
+                  data-img="assets/image/ceiling/white.jpg"
+                >
+                  <span>шумоподавление</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="4" y1="9" x2="4" y2="15"></line>
+                    <line x1="8" y1="6" x2="8" y2="18"></line>
+                    <line x1="12" y1="3" x2="12" y2="21"></line>
+                    <line x1="16" y1="6" x2="16" y2="18"></line>
+                    <line x1="20" y1="9" x2="20" y2="15"></line>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ─── 3.1 ВЕРТИКАЛЬНЫЕ БАФФЛЫ: ХАРАКТЕРИСТИКИ И ГАЛЕРЕЯ (РУЧНОЙ СЛАЙДЕР) ─── -->
+      <section class="ceil-product-details-wrapper reveal">
+        <!-- Левая часть: Ручной слайдер галереи (6 фотографий) -->
+        <div class="ceil-details-gallery" id="verticalBafflesGallery">
+          <!-- Звёздочка и текст кастомизации слева вверху -->
+          <div class="ceil-gallery-badge-topleft">
+            <svg class="ceil-star-icon" width="28" height="28" viewBox="0 0 24 24" fill="#fa4616">
+              <path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/>
+            </svg>
+            <span>доступна индивидуальная кастомизация — любой размер, цвет и уникальный узор.</span>
+          </div>
+
+          <!-- Переключатель "с освещением" справа вверху -->
+          <button class="ceil-gallery-light-btn is-active" type="button">
+            <span>с освещением</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+          </button>
+
+          <!-- Изображения слайдера (6 фото: с освещением / без освещения) -->
+          <div class="ceil-gallery-slides">
+            <img class="ceil-gallery-slide active" src="assets/image/ceiling/1-light.png" data-base="assets/image/ceiling/1-base.png" data-light="assets/image/ceiling/1-light.png" data-caption="модуль-сетка" data-subcaption="(модули стыкуются бесшовно)" alt="Слайд 1" />
+            <img class="ceil-gallery-slide" src="assets/image/ceiling/2-light.png" data-base="assets/image/ceiling/2-base.png" data-light="assets/image/ceiling/2-light.png" data-caption="прямые линии" data-subcaption="(стандартное исполнение)" alt="Слайд 2" />
+            <img class="ceil-gallery-slide" src="assets/image/ceiling/3-light.png" data-base="assets/image/ceiling/3-base.png" data-light="assets/image/ceiling/3-light.png" data-caption="армсофт" data-subcaption="(встраиваемый спот)" alt="Слайд 3" />
+            <img class="ceil-gallery-slide" src="assets/image/ceiling/4-light.png" data-base="assets/image/ceiling/4-base.png" data-light="assets/image/ceiling/4-light.png" data-caption="парящие баффлы" data-subcaption="(бесшовное соединение)" alt="Слайд 4" />
+            <img class="ceil-gallery-slide" src="assets/image/ceiling/5-light.png" data-base="assets/image/ceiling/5-base.png" data-light="assets/image/ceiling/5-light.png" data-caption="модульная система" data-subcaption="(индивидуальный узор)" alt="Слайд 5" />
+          </div>
+
+          <!-- Стрелки навигации (ручной слайдер) -->
+          <button class="ceil-gallery-arrow ceil-gallery-prev" type="button" aria-label="Предыдущий слайд">
+            <svg width="24" height="40" viewBox="0 0 24 40" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20,4 4,20 20,36"></polyline>
+            </svg>
+          </button>
+          <button class="ceil-gallery-arrow ceil-gallery-next" type="button" aria-label="Следующий слайд">
+            <svg width="24" height="40" viewBox="0 0 24 40" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="4,4 20,20 4,36"></polyline>
+            </svg>
+          </button>
+
+          <!-- Подпись снизу по центру -->
+          <div class="ceil-gallery-caption-bottom">
+            <div class="ceil-caption-title">модуль-сетка</div>
+            <div class="ceil-caption-sub">(модули стыкуются бесшовно)</div>
+          </div>
+        </div>
+
+        <!-- Правая часть: Таблица характеристик + кнопка -->
+        <div class="ceil-details-specs">
+          <h3 class="ceil-specs-title">вертикальные баффлы</h3>
+
+          <div class="ceil-specs-table">
+            <div class="ceil-specs-row">
+              <span class="ceil-specs-label">вариативный размер баффла (мм)</span>
+              <span class="ceil-specs-value">от 200 x 1200 x 24</span>
+            </div>
+            <div class="ceil-specs-row">
+              <span class="ceil-specs-label">цвета</span>
+              <span class="ceil-specs-value">более 30</span>
+            </div>
+            <div class="ceil-specs-row">
+              <span class="ceil-specs-label">плотность</span>
+              <span class="ceil-specs-value">4700 г/м²</span>
+            </div>
+            <div class="ceil-specs-row">
+              <span class="ceil-specs-label">коэффициент NRC</span>
+              <span class="ceil-specs-value">0,9</span>
+            </div>
+            <div class="ceil-specs-row">
+              <span class="ceil-specs-label">тип крепления</span>
+              <span class="ceil-specs-value">регулируемый тросиковый подвес</span>
+            </div>
+            <div class="ceil-specs-row ceil-specs-row--last">
+              <span class="ceil-specs-label">световой источник</span>
+              <span class="ceil-specs-value">встраиваемый спот</span>
+              <div class="ceil-spot-badge">
+                <img src="assets/misc-home/Icon-img_1.png.webp" alt="Спот" width="38" height="38" />
+                <span class="ceil-plus-badge">+</span>
+              </div>
+            </div>
+          </div>
+
+          <a href="#" class="ceil-btn-orange">перейти в каталог</a>
+        </div>
+      </section>
+
+      <!-- ─── 3.2 ГОРИЗОНТАЛЬНЫЕ ДИЗАЙН-БАФФЛЫ: баннер ─── -->
+      <section class="ceil-product reveal" id="horizontal-baffles">
+        <div class="ceil-product-hero">
+          <img
+            src="assets/image/ceiling/hor-bafl-1.png"
+            alt="Горизонтальные дизайн-баффлы Hubox"
+            loading="lazy"
+          />
+          <div class="ceil-product-hero-overlay">
+            <div class="ceil-product-hero-top">
+              <h2 class="ceil-product-hero-title">горизонтальные дизайн-баффлы</h2>
+              <p class="ceil-product-hero-desc">
+                лаконичные акустические баффлы, которые сочетают высокую
+                эффективность и широкие возможности дизайна благодаря
+                разнообразию размеров, узоров и цветов.
+              </p>
+              <div class="ceil-tags">
+                <span class="ceil-tag">HORECA</span>
+                <span class="ceil-tag">офисы</span>
+                <span class="ceil-tag">open space</span>
+              </div>
+            </div>
+
+            <div class="ceil-toggle-centered">
+              <div class="ceil-toggle-bar">
+                <button
+                  class="ceil-toggle-item is-active"
+                  type="button"
+                  data-img="assets/image/ceiling/hor-bafl-1.png"
+                >
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                  </svg>
+                  <span>шумоподавление<br />+ освещение</span>
+                </button>
+
+                <button
+                  class="ceil-toggle-item"
+                  type="button"
+                  data-img="assets/image/ceiling/hor-bafl-2.png"
+                >
+                  <span>шумоподавление</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="4" y1="9" x2="4" y2="15"></line>
+                    <line x1="8" y1="6" x2="8" y2="18"></line>
+                    <line x1="12" y1="3" x2="12" y2="21"></line>
+                    <line x1="16" y1="6" x2="16" y2="18"></line>
+                    <line x1="20" y1="9" x2="20" y2="15"></line>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ─── 3.2 ГОРИЗОНТАЛЬНЫЕ ДИЗАЙН-БАФФЛЫ: ХАРАКТЕРИСТИКИ И ГАЛЕРЕЯ (РУЧНОЙ СЛАЙДЕР) ─── -->
+      <section class="ceil-product-details-wrapper reveal">
+        <!-- Левая часть: Ручной слайдер галереи (3 фотографии с парой base/light) -->
+        <div class="ceil-details-gallery" id="horDesignBafflesGallery">
+          <!-- Звёздочка и текст кастомизации слева вверху -->
+          <div class="ceil-gallery-badge-topleft">
+            <svg class="ceil-star-icon" width="28" height="28" viewBox="0 0 24 24" fill="#fa4616">
+              <path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/>
+            </svg>
+            <span>доступна индивидуальная кастомизация — любой размер, цвет и уникальный узор.</span>
+          </div>
+
+          <!-- Переключатель "без освещения" / "с освещением" справа вверху -->
+          <button class="ceil-gallery-light-btn" type="button">
+            <span class="ceil-light-btn-text">без освещения</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+          </button>
+
+          <!-- Изображения слайдера (3 парные фото: без освещения / с освещением) -->
+          <div class="ceil-gallery-slides">
+            <img class="ceil-gallery-slide active" src="assets/image/ceiling/hor-design-bafl-1-base.png" data-base="assets/image/ceiling/hor-design-bafl-1-base.png" data-light="assets/image/ceiling/hor-design-bafl-1-light.png" data-caption="линии" alt="Линии" />
+            <img class="ceil-gallery-slide" src="assets/image/ceiling/hor-design-bafl-2-base.png" data-base="assets/image/ceiling/hor-design-bafl-2-base.png" data-light="assets/image/ceiling/hor-design-bafl-2-light.png" data-caption="волна" alt="Волна" />
+            <img class="ceil-gallery-slide" src="assets/image/ceiling/hor-design-bafl-3-base.png" data-base="assets/image/ceiling/hor-design-bafl-3-base.png" data-light="assets/image/ceiling/hor-design-bafl-3-light.png" data-caption="волна 3D" alt="Волна 3D" />
+          </div>
+
+          <!-- Стрелки навигации (ручной слайдер) -->
+          <button class="ceil-gallery-arrow ceil-gallery-prev" type="button" aria-label="Предыдущий слайд">
+            <svg width="24" height="40" viewBox="0 0 24 40" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20,4 4,20 20,36"></polyline>
+            </svg>
+          </button>
+          <button class="ceil-gallery-arrow ceil-gallery-next" type="button" aria-label="Следующий слайд">
+            <svg width="24" height="40" viewBox="0 0 24 40" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="4,4 20,20 4,36"></polyline>
+            </svg>
+          </button>
+
+          <!-- Подпись снизу по центру -->
+          <div class="ceil-gallery-caption-bottom">
+            <div class="ceil-caption-title">линии</div>
+          </div>
+        </div>
+
+        <!-- Правая часть: Таблица характеристик + кнопка -->
+        <div class="ceil-details-specs">
+          <h3 class="ceil-specs-title">горизонтальные дизайн-баффлы</h3>
+
+          <div class="ceil-specs-table">
+            <div class="ceil-specs-row">
+              <span class="ceil-specs-label">диаметр/толщина (мм)</span>
+              <span class="ceil-specs-value">до 1200 / 24</span>
+            </div>
+            <div class="ceil-specs-row">
+              <span class="ceil-specs-label">цвета</span>
+              <span class="ceil-specs-value">более 30</span>
+            </div>
+            <div class="ceil-specs-row">
+              <span class="ceil-specs-label">плотность</span>
+              <span class="ceil-specs-value">4700 г/м²</span>
+            </div>
+            <div class="ceil-specs-row">
+              <span class="ceil-specs-label">коэффициент NRC</span>
+              <span class="ceil-specs-value">0,9</span>
+            </div>
+            <div class="ceil-specs-row">
+              <span class="ceil-specs-label">тип крепления</span>
+              <span class="ceil-specs-value">регулируемый тросиковый подвес</span>
+            </div>
+            <div class="ceil-specs-row ceil-specs-row--last">
+              <span class="ceil-specs-label">световой источник</span>
+              <span class="ceil-specs-value">встраиваемый световой профиль</span>
+              <div class="ceil-spot-badge">
+                <img src="assets/misc-home/Icon-img_2.png.webp" alt="Профиль" width="38" height="38" />
+                <span class="ceil-plus-badge">+</span>
+              </div>
+            </div>
+          </div>
+
+          <a href="#" class="ceil-btn-orange">перейти в каталог</a>
+        </div>
+      </section>
+
+      <!-- ─── 3.3 ПАРЯЩИЕ СТЕНЫ ДЛЯ ОТКРЫТЫХ ПРОСТРАНСТВ: баннер ─── -->
+      <section class="ceil-product reveal" id="floating-walls">
+        <div class="ceil-product-hero">
+          <img
+            src="assets/image/ceiling/wall-base.png"
+            alt="Парящие стены для открытых пространств Hubox"
+            loading="lazy"
+          />
+          <div class="ceil-product-hero-overlay">
+            <div class="ceil-product-hero-top">
+              <h2 class="ceil-product-hero-title">
+                парящие стены<br />для открытых<br />пространств
+              </h2>
+              <p class="ceil-product-hero-desc">
+                hubox превращает акустические панели в выразительные архитектурные
+                элементы. потолочные баффлы, панели и перегородки создают комфортную
+                акустическую среду и расширяют возможности интерьерного дизайна.
+              </p>
+              <div class="ceil-tags">
+                <span class="ceil-tag">офисы</span>
+                <span class="ceil-tag">open space</span>
+              </div>
+            </div>
+
+            <div class="ceil-toggle-centered">
+              <div class="ceil-toggle-bar">
+                <button
+                  class="ceil-toggle-item is-active"
+                  type="button"
+                  data-img="assets/image/ceiling/wall-base.png"
+                >
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                  </svg>
+                  <span>шумоподавление<br />+ освещение</span>
+                </button>
+
+                <button
+                  class="ceil-toggle-item"
+                  type="button"
+                  data-img="assets/image/ceiling/wall-new.png"
+                >
+                  <span>шумоподавление</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="4" y1="9" x2="4" y2="15"></line>
+                    <line x1="8" y1="6" x2="8" y2="18"></line>
+                    <line x1="12" y1="3" x2="12" y2="21"></line>
+                    <line x1="16" y1="6" x2="16" y2="18"></line>
+                    <line x1="20" y1="9" x2="20" y2="15"></line>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ─── 3.3 ПАРЯЩИЕ СТЕНЫ: ХАРАКТЕРИСТИКИ И ГАЛЕРЕЯ (РУЧНОЙ СЛАЙДЕР) ─── -->
+      <section class="ceil-product-details-wrapper reveal">
+        <!-- Левая часть: Ручной слайдер галереи (3 фотографии с парой base/light) -->
+        <div class="ceil-details-gallery" id="hoveringWallsGallery">
+          <!-- Звёздочка и текст кастомизации слева вверху -->
+          <div class="ceil-gallery-badge-topleft">
+            <svg class="ceil-star-icon" width="28" height="28" viewBox="0 0 24 24" fill="#fa4616">
+              <path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/>
+            </svg>
+            <span>доступна индивидуальная кастомизация — любой размер, цвет и уникальный узор.</span>
+          </div>
+
+          <!-- Переключатель "с освещением" справа вверху -->
+          <button class="ceil-gallery-light-btn is-active" type="button">
+            <span class="ceil-light-btn-text">с освещением</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+          </button>
+
+          <!-- Изображения слайдера (3 парные фото: без освещения / с освещением) -->
+          <div class="ceil-gallery-slides">
+            <img class="ceil-gallery-slide active" src="assets/image/ceiling/hovering-light.png" data-base="assets/image/ceiling/hovering-base.png" data-light="assets/image/ceiling/hovering-light.png" data-caption="линии" alt="Линии" />
+            <img class="ceil-gallery-slide" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='600'><rect width='100%' height='100%' fill='%23d0d4dc'/></svg>" data-base="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='600'><rect width='100%' height='100%' fill='%23d0d4dc'/></svg>" data-light="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='600'><rect width='100%' height='100%' fill='%23e0e4ec'/></svg>" data-caption="перфоманс" alt="Перфоманс" />
+            <img class="ceil-gallery-slide" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='600'><rect width='100%' height='100%' fill='%23c8cbd4'/></svg>" data-base="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='600'><rect width='100%' height='100%' fill='%23c8cbd4'/></svg>" data-light="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='600'><rect width='100%' height='100%' fill='%23d8dbe4'/></svg>" data-caption="сегмент" alt="Сегмент" />
+          </div>
+
+          <!-- Стрелки навигации (ручной слайдер) -->
+          <button class="ceil-gallery-arrow ceil-gallery-prev" type="button" aria-label="Предыдущий слайд">
+            <svg width="24" height="40" viewBox="0 0 24 40" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20,4 4,20 20,36"></polyline>
+            </svg>
+          </button>
+          <button class="ceil-gallery-arrow ceil-gallery-next" type="button" aria-label="Следующий слайд">
+            <svg width="24" height="40" viewBox="0 0 24 40" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="4,4 20,20 4,36"></polyline>
+            </svg>
+          </button>
+
+          <!-- Подпись снизу по центру -->
+          <div class="ceil-gallery-caption-bottom">
+            <div class="ceil-caption-title">линии</div>
+          </div>
+        </div>
+
+        <!-- Правая часть: Таблица характеристик + кнопка -->
+        <div class="ceil-details-specs">
+          <h3 class="ceil-specs-title">парящие стены</h3>
+
+          <div class="ceil-specs-table">
+            <div class="ceil-specs-row">
+              <span class="ceil-specs-label">вариативный размер баффла (мм)</span>
+              <span class="ceil-specs-value">до 1200 x 2400 x 24</span>
+            </div>
+            <div class="ceil-specs-row">
+              <span class="ceil-specs-label">цвета</span>
+              <span class="ceil-specs-value">более 30</span>
+            </div>
+            <div class="ceil-specs-row">
+              <span class="ceil-specs-label">плотность</span>
+              <span class="ceil-specs-value">4700 г/м²</span>
+            </div>
+            <div class="ceil-specs-row">
+              <span class="ceil-specs-label">коэффициент NRC</span>
+              <span class="ceil-specs-value">0,9</span>
+            </div>
+            <div class="ceil-specs-row">
+              <span class="ceil-specs-label">тип крепления</span>
+              <span class="ceil-specs-value">регулируемый тросиковый подвес</span>
+            </div>
+            <div class="ceil-specs-row ceil-specs-row--last">
+              <span class="ceil-specs-label">световой источник</span>
+              <span class="ceil-specs-value">встраиваемый световой профиль</span>
+              <div class="ceil-spot-badge">
+                <img src="assets/misc-home/Icon-img_2.png.webp" alt="Профиль" width="38" height="38" />
+                <span class="ceil-plus-badge">+</span>
+              </div>
+            </div>
+          </div>
+
+          <a href="#" class="ceil-btn-orange">перейти в каталог</a>
+        </div>
+      </section>
+
+      <!-- ─── 3.4 СИСТЕМА АРМСТРОНГ: баннер ─── -->
+      <section class="ceil-product reveal" id="armstrong-banner">
+        <div class="ceil-product-hero">
+          <img
+            src="assets/image/ceiling/office.png"
+            alt="Потолочная система армстронг Hubox"
+            loading="lazy"
+          />
+          <div class="ceil-product-hero-overlay">
+            <div class="ceil-product-hero-top">
+              <h2 class="ceil-product-hero-title">потолочная система армстронг</h2>
+              <div class="ceil-tags">
+                <span class="ceil-tag">офисы</span>
+                <span class="ceil-tag">open space</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ─── 3.4 СИСТЕМА АРМСТРОНГ: ХАРАКТЕРИСТИКИ И ГАЛЕРЕЯ (РУЧНОЙ СЛАЙДЕР) ─── -->
+      <section class="ceil-product-details-wrapper reveal">
+        <!-- Левая часть: Ручной слайдер галереи (6 фотографий arm1..arm6 без кнопки освещения) -->
+        <div class="ceil-details-gallery" id="armstrongGallery">
+          <!-- Звёздочка и текст кастомизации слева вверху -->
+          <div class="ceil-gallery-badge-topleft">
+            <svg class="ceil-star-icon" width="28" height="28" viewBox="0 0 24 24" fill="#fa4616">
+              <path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/>
+            </svg>
+            <span>доступна индивидуальная кастомизация — любой размер, цвет и уникальный узор.</span>
+          </div>
+
+          <!-- Изображения слайдера (6 фото: arm1..arm6) -->
+          <div class="ceil-gallery-slides">
+            <img class="ceil-gallery-slide active" src="assets/image/ceiling/arm1.png" data-caption="армсофт" data-subcaption="" alt="Армсофт 1" />
+            <img class="ceil-gallery-slide" src="assets/image/ceiling/arm2.png" data-caption="армсофт радиус" data-subcaption="(однослойная)" alt="Армсофт 2" />
+            <img class="ceil-gallery-slide" src="assets/image/ceiling/arm3.png" data-caption="армсофт радиус" data-subcaption="(двуслойная)" alt="Армсофт 3" />
+            <img class="ceil-gallery-slide" src="assets/image/ceiling/arm4.png" data-caption="армсофт линии" data-subcaption="(однослойная)" alt="Армсофт 4" />
+            <img class="ceil-gallery-slide" src="assets/image/ceiling/arm5.png" data-caption="армсофт линии" data-subcaption="(двуслойная)" alt="Армсофт 5" />
+            <img class="ceil-gallery-slide" src="assets/image/ceiling/arm6.png" data-caption="армсофт 3D" data-subcaption="" alt="Армсофт 6" />
+          </div>
+
+          <!-- Стрелки навигации (ручной слайдер) -->
+          <button class="ceil-gallery-arrow ceil-gallery-prev" type="button" aria-label="Предыдущий слайд">
+            <svg width="24" height="40" viewBox="0 0 24 40" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20,4 4,20 20,36"></polyline>
+            </svg>
+          </button>
+          <button class="ceil-gallery-arrow ceil-gallery-next" type="button" aria-label="Следующий слайд">
+            <svg width="24" height="40" viewBox="0 0 24 40" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="4,4 20,20 4,36"></polyline>
+            </svg>
+          </button>
+
+          <!-- Подпись снизу по центру -->
+          <div class="ceil-gallery-caption-bottom">
+            <div class="ceil-caption-title">армсофт</div>
+            <div class="ceil-caption-sub"></div>
+          </div>
+        </div>
+
+        <!-- Правая часть: Таблица характеристик + кнопка -->
+        <div class="ceil-details-specs">
+          <h3 class="ceil-specs-title">потолочная система армстронг</h3>
+
+          <div class="ceil-specs-table">
+            <div class="ceil-specs-row">
+              <span class="ceil-specs-label">размер баффла (мм)</span>
+              <span class="ceil-specs-value">600 x 600 x 9/12</span>
+            </div>
+            <div class="ceil-specs-row">
+              <span class="ceil-specs-label">цвета</span>
+              <span class="ceil-specs-value">более 30</span>
+            </div>
+            <div class="ceil-specs-row">
+              <span class="ceil-specs-label">плотность</span>
+              <span class="ceil-specs-value">4700 г/м²</span>
+            </div>
+            <div class="ceil-specs-row">
+              <span class="ceil-specs-label">коэффициент NRC</span>
+              <span class="ceil-specs-value">0,9</span>
+            </div>
+            <div class="ceil-specs-row ceil-specs-row--last">
+              <span class="ceil-specs-label">тип крепления</span>
+              <span class="ceil-specs-value">устанавливаются в стандартную систему армстронг</span>
+            </div>
+          </div>
+
+          <a href="#" class="ceil-btn-orange">перейти в каталог</a>
+        </div>
+      </section>
+
+      <!-- 4. ГИБКАЯ ПЕРСОНАЛИЗАЦИЯ ────────────────────────────────────── -->
+      <section class="ceil-personal reveal" id="personal">
+        <div class="ceil-personal-head">
+          <h2>гибкая персонализация</h2>
+          <p class="ceil-personal-sub">
+            узор. цвет. форма.<br />брендирование пространства
+          </p>
+        </div>
+        <div class="ceil-personal-right">
+          <p class="ceil-personal-text">
+            на потолочные баффлы могут быть нанесены узоры различной глубины и
+            типов узоров - угловые, прямые, п-образные. наши дизайнеры и инженеры помогут
+            подобрать готовый узор для вашего дизайн проекта или создать
+            уникальное персонализированное решение, отражающие графический язык
+            коммуникации вашего бренда, как для клиентов и сотрудников
+          </p>
+          <a href="#" class="ceil-personal-btn">получить образцы и карту цветов</a>
+        </div>
+      </section>
+
+      <!-- ─── СРАВНЕНИЕ ПЕРСОНАЛИЗАЦИИ: ОФИСЫ / HORECA ─── -->
+      <section class="ceil-compare-section reveal" id="compare-personalization">
+        <div class="ceil-compare-container">
+          <!-- Левая колонка: без персонализации -->
+          <div class="ceil-compare-card">
+            <img
+              id="ceilCompareLeftImg"
+              src="assets/image/ceiling/office-without-per-1.png"
+              alt="Без персонализации"
+              loading="lazy"
+            />
+            <div class="ceil-compare-badge">без персонализации</div>
+          </div>
+
+          <!-- Правая колонка: с персонализацией -->
+          <div class="ceil-compare-card">
+            <img
+              id="ceilCompareRightImg"
+              src="assets/image/ceiling/office-per-1.png"
+              alt="Персонализация пространства"
+              loading="lazy"
+            />
+            <div class="ceil-compare-badge ceil-compare-badge--wide">
+              персонализация пространства с помощью продуктов hubox с бесконечной возможностью дизайна
+            </div>
+          </div>
+
+          <!-- Нижний центрированный переключатель: офисы / HORECA -->
+          <div class="ceil-compare-toggle-wrapper">
+            <div class="ceil-compare-toggle-bar">
+              <button
+                class="ceil-compare-toggle-btn is-active"
+                type="button"
+                data-left="assets/image/ceiling/office-without-per-1.png"
+                data-right="assets/image/ceiling/office-per-1.png"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                </svg>
+                <span>офисы</span>
+              </button>
+
+              <button
+                class="ceil-compare-toggle-btn"
+                type="button"
+                data-left="assets/image/ceiling/horeca-without-1.png"
+                data-right="assets/image/ceiling/horeca-1.jpg"
+              >
+                <span>HORECA</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+                  <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+                  <line x1="6" y1="1" x2="6" y2="4"></line>
+                  <line x1="10" y1="1" x2="10" y2="4"></line>
+                  <line x1="14" y1="1" x2="14" y2="4"></line>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. ФУРНИТУРА ─────────────────────────────────────────────────── -->
+      <section class="ceil-hardware reveal" id="hardware">
+        <div class="ceil-hardware-card">
+          <h2>современная фурнитура<br />и гибкая дизайн-архитектура</h2>
+          <p>
+            мы в Hubox применяем современную фурнитуру, используя точность
+            инженерного подхода для воплощения ваших самых амбициозных
+            дизайнерских концепций в осязаемую акустическую реальность с
+            высокими эксплуатационными характеристиками наших материалов.
+            позвольте нам стать опытным партнером в реализации вашего
+            проекта, от первоначальной концепции до окончательного монтажа
+          </p>
+        </div>
+        <div class="ceil-hardware-photo">
+          <img
+            src="assets/image/ceiling/furnt.png"
+            alt="Современная фурнитура Hubox"
+            loading="lazy"
+          />
+        </div>
+      </section>
+
+      <!-- 6. ПОЖАРНАЯ БЕЗОПАСНОСТЬ ────────────────────────────────────── -->
+      <section class="ceil-fire reveal" id="fire">
+        <div class="ceil-fire-head">
+          <h2>
+            потолочные решения hubox<br />трудно-воспламеняемы<br />и нетоксичны
+          </h2>
+          <div class="ceil-fire-btns">
+            <a href="fetr.html" class="ceil-fire-btn">подробно об эко-фетре</a>
+            <a href="#" class="ceil-fire-btn">акустические испытания</a>
+          </div>
+        </div>
+        <div class="ceil-fire-grid">
+          <div>
+            <span class="ceil-fire-value">А</span>
+            <span class="ceil-fire-label">класс звукопоглощения</span>
+          </div>
+          <div>
+            <span class="ceil-fire-value">0,9</span>
+            <span class="ceil-fire-label">коэффициент шумопоглощения NRC</span>
+          </div>
+          <div>
+            <span class="ceil-fire-value">Г1</span>
+            <span class="ceil-fire-label">слабогорючие</span>
+          </div>
+          <div>
+            <span class="ceil-fire-value">В1</span>
+            <span class="ceil-fire-label">трудновоспламеняемые</span>
+          </div>
+          <div>
+            <span class="ceil-fire-value">Т1</span>
+            <span class="ceil-fire-label">показатель токсичности (малоопасные)</span>
+          </div>
+          <div>
+            <span class="ceil-fire-value">Д1</span>
+            <span class="ceil-fire-label">с малой дымообразующей способностью</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. КОНТАКТЫ / ФОРМА ──────────────────────────────────────────── -->
+      <section class="ceil-contact reveal" id="contact-form">
+        <div class="ceil-contact-top">
+          <!-- Левая часть: Заголовок, буллеты, 3 оранжевые иконки -->
+          <div class="ceil-contact-left">
+            <h2>поможем<br />устранить<br />шум и эхо</h2>
+
+            <ul class="ceil-contact-list">
+              <li>поможем определить источник<br />и тип шума</li>
+              <li>подберём решение<br />под вашу задачу</li>
+            </ul>
+
+            <div class="ceil-contact-orange-socials">
+              <a href="https://wa.me/79819200133" class="ceil-orange-circle" aria-label="WhatsApp" target="_blank" rel="noopener">
+                <i class="fab fa-whatsapp"></i>
+              </a>
+              <a href="#" class="ceil-orange-circle" aria-label="Pinterest" target="_blank" rel="noopener">
+                <i class="fab fa-pinterest-p"></i>
+              </a>
+              <a href="https://t.me/+79819200133" class="ceil-orange-circle" aria-label="Telegram" target="_blank" rel="noopener">
+                <i class="fab fa-telegram-plane"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Правая часть: форма с полем телефон -->
+          <div class="ceil-contact-right">
+            <form class="ceil-contact-form" action="#" method="post">
+              <div class="ceil-form-field-line">
+                <input
+                  type="tel"
+                  id="ceilPhoneInput"
+                  placeholder="Телефон"
+                  required
+                />
+              </div>
+              <div class="ceil-form-check-clean">
+                <input type="checkbox" id="ceil-agree-clean" required />
+                <label for="ceil-agree-clean">
+                  нажимая на кнопку, я подтверждаю согласие с
+                  <a href="#">политикой конфиденциальности</a>
+                  и даю согласие на <a href="#">обработку персональных данных</a>
+                </label>
+              </div>
+              <button type="submit" class="ceil-form-btn-muted">
+                получить консультацию
+              </button>
+            </form>
+          </div>
+        </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== MAIN FOOTER ===== -->
+    <footer class="main-footer" id="contacts">
+      <div class="footer-container reveal">
+        <div class="footer-grid-row">
+          <div class="footer-info-left">
+            <p>ИП Некрасов А.В.</p>
+            <p>ИНН: 780431457793</p>
+          </div>
+          <div class="footer-info-right">
+            <a href="tel:+79819200133" class="footer-link">+79819200133</a>
+            <a href="mailto:saleshead@hubox.design" class="footer-link">saleshead@hubox.design</a>
+          </div>
+        </div>
+
+        <div class="footer-grid-row footer-grid-row--mid">
+          <div class="footer-info-left">
+            <p class="footer-address">
+              Россия, Санкт-Петербург, 195269, ул. Учительская, 23 лит А, офис 234
+            </p>
+          </div>
+          <div class="footer-info-right">
+            <p class="footer-copyright">
+              © Hubox. Зарегистрированный товарный знак. Все права защищены.
+            </p>
+          </div>
+        </div>
+
+        <div class="footer-bottom-links">
+          <a href="#">политика в отношении обработки персональных данных</a>
+          <a href="#">согласие на обработку персональных данных</a>
+          <a href="#">пользовательское соглашение</a>
+          <a href="#">политика использования файлов cookie</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ===== VIDEO MODAL ===== -->
+    <div class="video-modal" id="videoModal">
+      <div class="modal-overlay"></div>
+      <div class="modal-content">
+        <button class="close-modal" id="closeModal">&times;</button>
+        <video id="modalVideo" controls>
+          <source src="assets/videos/production.mp4" type="video/mp4" />
+          Ваш браузер не поддерживает видео.
+        </video>
+      </div>
+    </div>
+
+    <!-- ===== CALLBACK MODAL ===== -->
+    <div class="modal-callback" id="callbackModal">
+      <div class="modal-backdrop"></div>
+      <div class="modal-window">
+        <button class="modal-close" id="closeCallback">&times;</button>
+        <div class="modal-header">
+          <h2>обсудим проект?</h2>
+          <p>
+            подберем оптимальные материалы и предоставим техническую информацию
+          </p>
+        </div>
+        <form class="modal-form">
+          <div class="modal-input-group">
+            <label>имя</label>
+            <input type="text" placeholder="ваше имя" required />
+          </div>
+          <div class="modal-input-group">
+            <label>телефон</label>
+            <input
+              type="tel"
+              placeholder="+7 (999) 999-99-99"
+              inputmode="numeric"
+              maxlength="18"
+              required
+            />
+          </div>
+          <div class="modal-input-group">
+            <label>ваш комментарий</label>
+            <textarea placeholder="комментарий" rows="1"></textarea>
+          </div>
+          <div class="modal-checkbox-group">
+            <input type="checkbox" id="modal-agree" required />
+            <label for="modal-agree"
+              >нажимая на кнопку, я подтверждаю согласие с
+              <a href="#">политикой конфиденциальности</a> и даю согласие на
+              <a href="#">обработку персональных данных</a></label
+            >
+          </div>
+          <button type="submit" class="btn-modal-submit">отправить</button>
+        </form>
+      </div>
+    </div>
+
+
+    <script src="scripts/slider.js"></script>
+    <script src="scripts/script.js"></script>
+    <script src="scripts/vendor/simpleParallax.min.js"></script>
+    <script src="scripts/parallax-init.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const toggleItems = document.querySelectorAll(".ceil-toggle-bar .ceil-toggle-item");
+        toggleItems.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            const bar = btn.closest(".ceil-toggle-bar");
+            if (!bar) return;
+            bar.querySelectorAll(".ceil-toggle-item").forEach(function (b) {
+              b.classList.remove("is-active");
+            });
+            btn.classList.add("is-active");
+
+            const hero = btn.closest(".ceil-product-hero");
+            if (!hero) return;
+            const img = hero.querySelector("img");
+            const newSrc = btn.getAttribute("data-img");
+            if (img && newSrc) {
+              img.style.transition = "opacity 0.3s ease";
+              img.style.opacity = "0.3";
+              setTimeout(function () {
+                img.src = newSrc;
+                img.style.opacity = "1";
+              }, 150);
+            }
+          });
+        });
+      });
+    </script>
+    <script>
+      (function initVerticalBafflesGallery() {
+        const gallery = document.getElementById("verticalBafflesGallery");
+        if (!gallery) return;
+
+        const slides = gallery.querySelectorAll(".ceil-gallery-slide");
+        const prevBtn = gallery.querySelector(".ceil-gallery-prev");
+        const nextBtn = gallery.querySelector(".ceil-gallery-next");
+        const lightBtn = gallery.querySelector(".ceil-gallery-light-btn");
+        const titleEl = gallery.querySelector(".ceil-caption-title");
+        const subEl = gallery.querySelector(".ceil-caption-sub");
+
+        let currentIdx = 0;
+        let isLightActive = lightBtn ? lightBtn.classList.contains("is-active") : true;
+
+        function updateGallery() {
+          slides.forEach((slide, i) => {
+            const isActive = (i === currentIdx);
+            slide.classList.toggle("active", isActive);
+
+            if (isActive) {
+              const baseSrc = slide.getAttribute("data-base");
+              const lightSrc = slide.getAttribute("data-light");
+              const newSrc = isLightActive ? lightSrc : baseSrc;
+
+              if (newSrc && slide.src !== newSrc) {
+                slide.src = newSrc;
+              }
+
+              const cap = slide.getAttribute("data-caption");
+              const sub = slide.getAttribute("data-subcaption");
+              if (cap && titleEl) titleEl.textContent = cap;
+              if (sub && subEl) subEl.textContent = sub;
+            }
+          });
+
+          if (lightBtn) {
+            lightBtn.classList.toggle("is-active", isLightActive);
+          }
+        }
+
+        if (prevBtn) {
+          prevBtn.addEventListener("click", () => {
+            currentIdx = (currentIdx - 1 + slides.length) % slides.length;
+            updateGallery();
+          });
+        }
+
+        if (nextBtn) {
+          nextBtn.addEventListener("click", () => {
+            currentIdx = (currentIdx + 1) % slides.length;
+            updateGallery();
+          });
+        }
+
+        if (lightBtn) {
+          lightBtn.addEventListener("click", () => {
+            isLightActive = !isLightActive;
+            updateGallery();
+          });
+        }
+
+        updateGallery();
+      })();
+    </script>
+    <script>
+      (function initHorDesignBafflesGallery() {
+        const gallery = document.getElementById("horDesignBafflesGallery");
+        if (!gallery) return;
+
+        const slides = gallery.querySelectorAll(".ceil-gallery-slide");
+        const prevBtn = gallery.querySelector(".ceil-gallery-prev");
+        const nextBtn = gallery.querySelector(".ceil-gallery-next");
+        const lightBtn = gallery.querySelector(".ceil-gallery-light-btn");
+        const lightText = lightBtn ? lightBtn.querySelector(".ceil-light-btn-text") : null;
+        const titleEl = gallery.querySelector(".ceil-caption-title");
+
+        let currentIdx = 0;
+        let isLightActive = false;
+
+        function updateGallery() {
+          slides.forEach((slide, i) => {
+            const isActive = (i === currentIdx);
+            slide.classList.toggle("active", isActive);
+
+            if (isActive) {
+              const baseSrc = slide.getAttribute("data-base");
+              const lightSrc = slide.getAttribute("data-light");
+              const newSrc = isLightActive ? lightSrc : baseSrc;
+
+              if (newSrc && slide.src !== newSrc) {
+                slide.src = newSrc;
+              }
+
+              const cap = slide.getAttribute("data-caption");
+              if (cap && titleEl) titleEl.textContent = cap;
+            }
+          });
+
+          if (lightBtn) {
+            lightBtn.classList.toggle("is-active", isLightActive);
+            if (lightText) {
+              lightText.textContent = isLightActive ? "с освещением" : "без освещения";
+            }
+          }
+        }
+
+        if (prevBtn) {
+          prevBtn.addEventListener("click", () => {
+            currentIdx = (currentIdx - 1 + slides.length) % slides.length;
+            updateGallery();
+          });
+        }
+
+        if (nextBtn) {
+          nextBtn.addEventListener("click", () => {
+            currentIdx = (currentIdx + 1) % slides.length;
+            updateGallery();
+          });
+        }
+
+        if (lightBtn) {
+          lightBtn.addEventListener("click", () => {
+            isLightActive = !isLightActive;
+            updateGallery();
+          });
+        }
+
+        updateGallery();
+      })();
+    </script>
+    <script>
+      (function initHoveringWallsGallery() {
+        const gallery = document.getElementById("hoveringWallsGallery");
+        if (!gallery) return;
+
+        const slides = gallery.querySelectorAll(".ceil-gallery-slide");
+        const prevBtn = gallery.querySelector(".ceil-gallery-prev");
+        const nextBtn = gallery.querySelector(".ceil-gallery-next");
+        const lightBtn = gallery.querySelector(".ceil-gallery-light-btn");
+        const lightText = lightBtn ? lightBtn.querySelector(".ceil-light-btn-text") : null;
+        const titleEl = gallery.querySelector(".ceil-caption-title");
+
+        let currentIdx = 0;
+        let isLightActive = true;
+
+        function updateGallery() {
+          slides.forEach((slide, i) => {
+            const isActive = (i === currentIdx);
+            slide.classList.toggle("active", isActive);
+
+            if (isActive) {
+              const baseSrc = slide.getAttribute("data-base");
+              const lightSrc = slide.getAttribute("data-light");
+              const newSrc = isLightActive ? lightSrc : baseSrc;
+
+              if (newSrc && slide.src !== newSrc) {
+                slide.src = newSrc;
+              }
+
+              const cap = slide.getAttribute("data-caption");
+              if (cap && titleEl) titleEl.textContent = cap;
+            }
+          });
+
+          if (lightBtn) {
+            lightBtn.classList.toggle("is-active", isLightActive);
+            if (lightText) {
+              lightText.textContent = isLightActive ? "с освещением" : "без освещения";
+            }
+          }
+        }
+
+        if (prevBtn) {
+          prevBtn.addEventListener("click", () => {
+            currentIdx = (currentIdx - 1 + slides.length) % slides.length;
+            updateGallery();
+          });
+        }
+
+        if (nextBtn) {
+          nextBtn.addEventListener("click", () => {
+            currentIdx = (currentIdx + 1) % slides.length;
+            updateGallery();
+          });
+        }
+
+        if (lightBtn) {
+          lightBtn.addEventListener("click", () => {
+            isLightActive = !isLightActive;
+            updateGallery();
+          });
+        }
+
+        updateGallery();
+      })();
+    </script>
+    <script>
+      (function initArmstrongGallery() {
+        const gallery = document.getElementById("armstrongGallery");
+        if (!gallery) return;
+
+        const slides = gallery.querySelectorAll(".ceil-gallery-slide");
+        const prevBtn = gallery.querySelector(".ceil-gallery-prev");
+        const nextBtn = gallery.querySelector(".ceil-gallery-next");
+        const titleEl = gallery.querySelector(".ceil-caption-title");
+        const subEl = gallery.querySelector(".ceil-caption-sub");
+
+        let currentIdx = 0;
+
+        function updateGallery() {
+          slides.forEach((slide, i) => {
+            const isActive = (i === currentIdx);
+            slide.classList.toggle("active", isActive);
+
+            if (isActive) {
+              const cap = slide.getAttribute("data-caption");
+              const sub = slide.getAttribute("data-subcaption");
+              if (cap && titleEl) titleEl.textContent = cap;
+              if (subEl) subEl.textContent = sub || "";
+            }
+          });
+        }
+
+        if (prevBtn) {
+          prevBtn.addEventListener("click", () => {
+            currentIdx = (currentIdx - 1 + slides.length) % slides.length;
+            updateGallery();
+          });
+        }
+
+        if (nextBtn) {
+          nextBtn.addEventListener("click", () => {
+            currentIdx = (currentIdx + 1) % slides.length;
+            updateGallery();
+          });
+        }
+
+        updateGallery();
+      })();
+    </script>
+    <script>
+      (function initComparePersonalization() {
+        const toggleBtns = document.querySelectorAll(".ceil-compare-toggle-btn");
+        const leftImg = document.getElementById("ceilCompareLeftImg");
+        const rightImg = document.getElementById("ceilCompareRightImg");
+
+        toggleBtns.forEach(btn => {
+          btn.addEventListener("click", () => {
+            toggleBtns.forEach(b => b.classList.remove("is-active"));
+            btn.classList.add("is-active");
+
+            const newLeft = btn.getAttribute("data-left");
+            const newRight = btn.getAttribute("data-right");
+
+            if (leftImg && newLeft) {
+              leftImg.style.opacity = "0.3";
+              setTimeout(() => {
+                leftImg.src = newLeft;
+                leftImg.style.opacity = "1";
+              }, 150);
+            }
+
+            if (rightImg && newRight) {
+              rightImg.style.opacity = "0.3";
+              setTimeout(() => {
+                rightImg.src = newRight;
+                rightImg.style.opacity = "1";
+              }, 150);
+            }
+          });
+        });
+      })();
+    </script>
+      <script src="js/home/01-header.js"></script>
+    <script src="js/home/02-mobile-menu.js"></script>
+  </body>
+</html>
